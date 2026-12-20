@@ -15,6 +15,7 @@ maintainers:
         members:
           - AlexsJones
           - AnaisUrlichs
+          - CJstate
       - name: "emeritus"
         managed: false
         members:
